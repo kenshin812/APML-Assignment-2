@@ -1,0 +1,20 @@
+# Environment for Tutorial 2 and Assignment 2.
+# Adds tqdm (progress bars, used in Tutorial 2), and pm4py and Graphviz (the optional process discovery task in Assignment 2).
+# First time:                 conda env create -f environment.yml
+# Environment already exists: conda env update -f environment.yml
+name: apml26-27
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - notebook
+  - ipykernel
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - tqdm
+  - pm4py
+  - graphviz
